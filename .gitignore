@@ -1,0 +1,13 @@
+# Firmware build artifacts
+firmware/build/
+
+# Python / Backend
+backend/.venv/
+backend/*.db
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dashboard / Node
+dashboard/node_modules/
+dashboard/dist/
